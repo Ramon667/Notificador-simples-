@@ -1,9 +1,9 @@
 {
-  "started_at_utc": "2026-12-04T08:31:21+00:00",
-  "started_at_local": "2026-12-04T05:31:21-03:00",
+  "started_at_utc": "2026-12-04T17:20:01+00:00",
+  "started_at_local": "2026-12-04T14:20:01-03:00",
   "timezone": "America/Fortaleza",
-  "finished_at_utc": "2026-12-04T08:31:24+00:00",
-  "finished_at_local": "2026-12-04T05:31:24-03:00",
+  "finished_at_utc": "2026-12-04T17:20:02+00:00",
+  "finished_at_local": "2026-12-04T14:20:02-03:00",
   "success": true,
   "pdfs_found": 11,
   "new_pdfs": 0,
